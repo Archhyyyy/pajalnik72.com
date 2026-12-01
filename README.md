@@ -1,1 +1,1 @@
-# sweeden-vlog.site
+# pajalnik72.com
